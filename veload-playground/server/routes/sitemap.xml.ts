@@ -13,6 +13,7 @@ export function documentationRoutes(): Array<{
     { path: "/", changefreq: "weekly", priority: "1.0" },
     { path: "/loaders", changefreq: "weekly", priority: "0.9" },
     { path: "/skeletons", changefreq: "weekly", priority: "0.9" },
+    { path: "/demos/overlapping-requests", changefreq: "monthly", priority: "0.8" },
     { path: "/docs/installation", changefreq: "monthly", priority: "0.8" },
     { path: "/docs/accessibility", changefreq: "monthly", priority: "0.7" },
     { path: "/docs/api", changefreq: "monthly", priority: "0.8" },

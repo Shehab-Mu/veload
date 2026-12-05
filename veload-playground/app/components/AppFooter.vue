@@ -15,6 +15,7 @@ const sections = [
     links: [
       { label: "Installation", to: "/docs/installation" },
       { label: "Accessibility", to: "/docs/accessibility" },
+      { label: "Overlapping requests", to: "/demos/overlapping-requests" },
     ],
   },
 ];

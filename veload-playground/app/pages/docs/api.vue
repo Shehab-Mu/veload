@@ -325,6 +325,14 @@ const customProperties = [
         >
           <h3 class="api-block__title">{{ composable.name }}</h3>
           <p class="api-block__summary">{{ composable.summary }}</p>
+          <p
+            v-if="composable.name === 'useDelayedLoading(options?)'"
+            class="api-block__summary"
+          >
+            <NuxtLink to="/demos/overlapping-requests">
+              Try the interactive Overlapping requests demo
+            </NuxtLink>
+          </p>
 
           <div
             class="api-table__wrapper"
