@@ -6,6 +6,7 @@ const route = useRoute();
 const links = [
   { label: "Loaders", to: "/loaders" },
   { label: "Skeletons", to: "/skeletons" },
+  { label: "Demos", to: "/demos/overlapping-requests" },
   { label: "API", to: "/docs/api" },
   { label: "Accessibility", to: "/docs/accessibility" },
 ];
